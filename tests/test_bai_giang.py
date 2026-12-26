@@ -1287,7 +1287,7 @@ def test_bai_g7_toi_uu():
     text, d = lesson("07-phan-bo-danh-muc"), pg.known_world()
     assert f"| **{number(d['tren_giay'], 2)}** |" in text and f"| {number(d['that'], 2)} |" in text
     assert f"| **{number(d['chia_deu'], 2)}** |" in text and ti_le(d["nang_nhat"]) in text
-    assert round(d["so_ma"]) == 6
+    assert round(d["so_ma"]) == 5
 
 
 @needs_prices

@@ -46,10 +46,10 @@ Repo tạo ra 20 cổ phiếu giả lập **giống hệt nhau**: lãi trung bì
 
 | | Trung bình 500 lần |
 |---|---:|
-| Số mã máy chọn | khoảng 6 trên 20 |
-| Tỷ lệ dồn vào mã nặng nhất | 41% |
-| Sharpe máy **tưởng** là có | **1,32** |
-| Sharpe **thật** của danh mục đó | 0,44 |
+| Số mã máy chọn | khoảng 5 trên 20 |
+| Tỷ lệ dồn vào mã nặng nhất | 42% |
+| Sharpe máy **tưởng** là có | **1,33** |
+| Sharpe **thật** của danh mục đó | 0,43 |
 | Sharpe thật nếu chỉ cần chia đều | **0,53** |
 
 Đáp án cho câu đoán thứ nhất: nó dồn vào vài mã. Trong 60 tháng, thể nào cũng có vài cổ phiếu **tình cờ** lãi cao hơn. Máy tưởng đó là bản chất, và dồn tiền vào đúng những chỗ bị ước lượng quá cao.
@@ -116,7 +116,7 @@ Khi trình bày một danh mục tối ưu, luôn đặt chia đều cạnh nó.
 ## 8. Liên hệ với data science
 
 - **Optimizer tìm chỗ model sai nhiều nhất.** Bất kỳ khi nào bạn dự đoán trước rồi tối ưu trên dự đoán đó, kết quả sẽ nghiêng về các ước lượng lạc quan. Chọn chiến dịch có tỷ lệ chuyển đổi dự đoán cao nhất cũng gặp đúng chuyện này, tên là *winner's curse*.
-- **Sharpe 1,32 trên giấy và 0,44 ngoài đời** là khoảng cách giữa train và test.
+- **Sharpe 1,33 trên giấy và 0,43 ngoài đời** là khoảng cách giữa train và test.
 - **Ma trận tương quan của 404 mã có hơn 81 nghìn số, mà chỉ có 60 tháng.** Số tham số lớn hơn số quan sát nhiều lần, nên phải kéo về một cấu trúc đơn giản hơn.
 
 ## 9. Ba điều cần nhớ
@@ -161,7 +161,7 @@ def toi_uu(lai, hiep_phuong_sai):
 rng = np.random.default_rng(1)
 lai_that = np.full(20, 0.8)
 cov_that = 81 * (0.3 + 0.7 * np.eye(20))  # dao động 9%, tương quan 0,3
-x = rng.multivariate_normal(lai_that, cov_that, 60)
+x = rng.multivariate_normal(lai_that, cov_that, 60, method="cholesky")
 w = toi_uu(x.mean(0), np.cov(x.T))
 
 

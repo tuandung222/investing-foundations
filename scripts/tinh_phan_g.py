@@ -39,7 +39,8 @@ def known_world(times: int = 500, n: int = 20, months: int = 60, seed: int = 0) 
         return float(w @ m / np.sqrt(w @ c @ w) * 12**0.5)
 
     for _ in range(times):
-        x = rng.multivariate_normal(mean, cov, months)
+        # cách mặc định (svd) bốc ra số khác nhau giữa các hệ điều hành
+        x = rng.multivariate_normal(mean, cov, months, method="cholesky")
         m, c = x.mean(0), np.cov(x.T)
         w, calm = best_mix(m, c), best_mix(np.ones(n), c)
         out.append(

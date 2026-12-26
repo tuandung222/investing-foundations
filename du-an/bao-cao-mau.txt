@@ -1,0 +1,52 @@
+=== trang 1 ===
+CÔNG TY CỔ PHẦN XYZ (công ty giả định, dùng để tập)
+Báo cáo tài chính hợp nhất năm 2026. Đơn vị tính: triệu đồng.
+Mục lục: Báo cáo kiểm toán, trang 2. Báo cáo tình hình tài chính, trang 3 và 4. Kết quả kinh doanh, trang 5. Lưu chuyển tiền tệ, trang 6. Thuyết minh, trang 7 tới 10.
+=== trang 2 ===
+BÁO CÁO KIỂM TOÁN ĐỘC LẬP
+Ý kiến của kiểm toán viên: báo cáo tài chính hợp nhất đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính tại ngày 31/12/2026. Đây là ý kiến chấp nhận toàn phần. Ngày ký: 18/3/2027.
+=== trang 3 ===
+BÁO CÁO TÌNH HÌNH TÀI CHÍNH: TÀI SẢN (đơn vị: triệu đồng)
+Số cuối năm, số đầu năm.
+Tiền và các khoản tương đương tiền: 120.500; 98.200.
+Đầu tư tài chính ngắn hạn: 300.000; 340.000.
+Phải thu ngắn hạn của khách hàng: 410.300; 255.100.
+Hàng tồn kho: 380.750; 372.400.
+Tài sản cố định: 905.000; 940.600.
+Tổng cộng tài sản: 2.116.550; 2.006.300.
+=== trang 4 ===
+BÁO CÁO TÌNH HÌNH TÀI CHÍNH: NGUỒN VỐN (đơn vị: triệu đồng)
+Số cuối năm, số đầu năm.
+Vay ngắn hạn: 350.000; 280.000.
+Vay dài hạn: 210.000; 260.000.
+Phải trả người bán: 236.550; 266.300.
+Vốn chủ sở hữu: 1.320.000; 1.200.000.
+Tổng cộng nguồn vốn: 2.116.550; 2.006.300.
+=== trang 5 ===
+BÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH (đơn vị: triệu đồng)
+Năm nay, năm trước.
+Doanh thu thuần: 2.450.000; 2.180.000.
+Giá vốn hàng bán: 1.862.000; 1.635.000.
+Lợi nhuận gộp: 588.000; 545.000.
+Lợi nhuận sau thuế: 180.000; 172.500.
+=== trang 6 ===
+BÁO CÁO LƯU CHUYỂN TIỀN TỆ (đơn vị: triệu đồng)
+Năm nay, năm trước.
+Lưu chuyển tiền thuần từ hoạt động kinh doanh: 62.300; 158.400.
+Tiền chi mua sắm tài sản cố định: 40.000; 85.000.
+Tiền thu từ giảm đầu tư tài chính ngắn hạn: 40.000; 0.
+Tiền đi vay, đã trừ tiền trả nợ gốc: 20.000; 10.000.
+Cổ tức đã trả cho cổ đông: 60.000; 60.000.
+Tiền tăng trong năm: 22.300; 23.400.
+=== trang 7 ===
+THUYẾT MINH: CHÍNH SÁCH KẾ TOÁN
+Doanh thu được ghi nhận khi hàng đã giao và khách chấp nhận. Hàng tồn kho tính theo phương pháp bình quân gia quyền. Tài sản cố định khấu hao theo đường thẳng, máy móc từ 5 tới 12 năm.
+=== trang 8 ===
+THUYẾT MINH: PHẢI THU CỦA KHÁCH HÀNG (đơn vị: triệu đồng)
+Ba khách hàng lớn nhất chiếm 68% số phải thu, trong đó một khách hàng chiếm 41%. Dự phòng phải thu khó đòi tại ngày 31/12/2026 là 12.400. Khoản quá hạn trên 180 ngày là 35.600.
+=== trang 9 ===
+THUYẾT MINH: CÁC KHOẢN VAY (đơn vị: triệu đồng)
+Vay ngắn hạn bằng tiền Việt, lãi suất từ 7,2% tới 9,1% một năm, bảo đảm bằng hàng tồn kho và nhà xưởng. Vay dài hạn 210.000 đáo hạn vào năm 2029, lãi suất thả nổi.
+=== trang 10 ===
+THUYẾT MINH: SỰ KIỆN SAU NGÀY KẾT THÚC NĂM (đơn vị: triệu đồng)
+Ngày 22/1/2027, hội đồng quản trị thông qua kế hoạch xây nhà máy thứ hai với tổng vốn dự kiến 600.000, dự kiến vay 70%. Giao dịch với bên liên quan trong năm: mua nguyên liệu 215.000 từ một công ty do thành viên hội đồng quản trị góp vốn.

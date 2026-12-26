@@ -1,0 +1,138 @@
+site_name: Đầu tư cho data scientist
+site_description: Bài giảng tiếng Việt về các kênh đầu tư, viết cho data scientist mới bắt đầu.
+# CI đặt SITE_URL. Trên máy thì để trống, nên trang nằm ngay ở gốc http://127.0.0.1:8000/.
+site_url: !ENV [SITE_URL, ""]
+
+copyright: >-
+  Ghi chép tự học, miễn phí, không quảng cáo. Không phải tư vấn đầu tư, không khuyến nghị mua bán.
+  <a href="https://github.com/tuandung222/investing-foundations/issues">Báo lỗi hoặc yêu cầu gỡ nội dung</a>.
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: Chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Chế độ sáng
+
+validation:
+  links:
+    anchors: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-chtml.js
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - "Bài 0. Chuyện 100 triệu của năm 2026": index.md
+  - "Đường nhanh: đọc từ trên xuống":
+      - "A1. Lạm phát": a-nen-tang/01-lam-phat.md
+      - "A4. Rủi ro": a-nen-tang/04-rui-ro.md
+      - "B1. Tiết kiệm": b-cac-kenh/01-tiet-kiem.md
+      - "B4. Cổ phiếu": b-cac-kenh/04-co-phieu.md
+      - "B6. Quỹ mở và ETF": b-cac-kenh/06-quy-mo-etf.md
+      - "B7. Vàng": b-cac-kenh/07-vang.md
+      - "B10. Bitcoin": b-cac-kenh/10-bitcoin.md
+      - "C5. Lãi suất và Fed": c-thi-truong/05-lai-suat-fed.md
+      - "F1. Từ điển chứng khoán": f-theo-kip/01-tu-dien.md
+  - "Phần A: các bài nền tảng còn lại":
+      - "A2. Lãi suất và lãi kép": a-nen-tang/02-lai-kep.md
+      - "A3. Tiền hôm nay và tiền ngày mai": a-nen-tang/03-gia-tri-hien-tai.md
+      - "A5. Đa dạng hóa": a-nen-tang/05-da-dang-hoa.md
+      - "A6. Việc nên làm trước khi đầu tư": a-nen-tang/06-truoc-khi-dau-tu.md
+  - "Phần B: các kênh còn lại":
+      - "B2. Trái phiếu chính phủ": b-cac-kenh/02-trai-phieu-chinh-phu.md
+      - "B3. Trái phiếu doanh nghiệp": b-cac-kenh/03-trai-phieu-doanh-nghiep.md
+      - "B5. VN-Index và các chỉ số": b-cac-kenh/05-vn-index.md
+      - "B8. Bất động sản": b-cac-kenh/08-bat-dong-san.md
+      - "B9. Ngoại tệ, cổ phiếu nước ngoài": b-cac-kenh/09-ngoai-te-co-phieu-nuoc-ngoai.md
+      - "B11. Ethereum, stablecoin": b-cac-kenh/11-ethereum-stablecoin.md
+      - "B12. Phái sinh, chứng quyền": b-cac-kenh/12-phai-sinh.md
+      - "B13. Hưu trí, bảo hiểm": b-cac-kenh/13-huu-tri-bao-hiem.md
+      - "B14. So sánh các kênh": b-cac-kenh/14-so-sanh-cac-kenh.md
+  - "Phần C: thị trường vận hành":
+      - "C1. Mua một cổ phiếu": c-thi-truong/01-mua-mot-co-phieu.md
+      - "C2. Ai trên thị trường": c-thi-truong/02-ai-tren-thi-truong.md
+      - "C3. Cổ tức, phát hành thêm, IPO": c-thi-truong/03-co-tuc-phat-hanh-them.md
+      - "C4. Margin và bán khống": c-thi-truong/04-margin-ban-khong.md
+      - "C6. Dòng vốn ngoại, nâng hạng": c-thi-truong/06-dong-von-ngoai.md
+      - "C7. Sàn crypto, ví và khóa": c-thi-truong/07-san-crypto-vi-khoa.md
+  - "Phần D: đắt hay rẻ":
+      - "D1. Báo cáo tài chính": d-dat-hay-re/01-bao-cao-tai-chinh.md
+      - "D2. P/E, P/B, ROE": d-dat-hay-re/02-pe-pb-roe.md
+      - "D3. Định giá bằng dòng tiền": d-dat-hay-re/03-dong-tien.md
+      - "D4. Phân tích kỹ thuật": d-dat-hay-re/04-phan-tich-ky-thuat.md
+      - "D5. Tự chọn hay mua cả thị trường": d-dat-hay-re/05-tu-chon-hay-mua-ca.md
+      - "D6. Alpha, beta, factor": d-dat-hay-re/06-alpha-beta-factor.md
+  - "Phần E: con người và những cái bẫy":
+      - "E1. Lỗi tâm lý": e-con-nguoi/01-tam-ly.md
+      - "E2. Nhận diện lừa đảo": e-con-nguoi/02-nhan-dien-lua-dao.md
+      - "E3. Những cú sập": e-con-nguoi/03-nhung-cu-sap.md
+      - "E4. Kênh trái phép và án tù": e-con-nguoi/04-kenh-trai-phep-va-an-tu.md
+  - "Phần F: theo kịp câu chuyện":
+      - "F2. Đọc một bản tin": f-theo-kip/02-doc-ban-tin.md
+      - "F3. Thói quen 15 phút": f-theo-kip/03-thoi-quen-15-phut.md
+  - "Phần G: bài toán cho data scientist":
+      - "G1. Bản đồ các bài toán": g-bai-toan/01-ban-do.md
+      - "G2. Dữ liệu giá": g-bai-toan/02-du-lieu-gia.md
+      - "G3. Nguồn dữ liệu": g-bai-toan/03-nguon-du-lieu.md
+      - "G4. Dự báo giá": g-bai-toan/04-du-bao-gia.md
+      - "G5. Dự báo độ dao động": g-bai-toan/05-dao-dong.md
+      - "G6. Backtest": g-bai-toan/06-backtest.md
+      - "G7. Phân bổ danh mục": g-bai-toan/07-phan-bo-danh-muc.md
+      - "G8. Đo rủi ro": g-bai-toan/08-do-rui-ro.md
+      - "G9. Tìm alpha bằng machine learning": g-bai-toan/09-ml-tim-alpha.md
+      - "G10. Chấm điểm tín dụng": g-bai-toan/10-tin-dung.md
+      - "G11. Gian lận, rửa tiền": g-bai-toan/11-gian-lan.md
+      - "G12. NLP và LLM": g-bai-toan/12-nlp-llm.md
+      - "G13. Khớp lệnh, tạo lập thị trường": g-bai-toan/13-khop-lenh.md
+      - "G14. Dữ liệu trong app": g-bai-toan/14-san-pham.md
+      - "G15. Nghề và lộ trình": g-bai-toan/15-nghe.md
+  - "Phần H: dự án thực hành":
+      - "H1. Danh mục giả lập": h-du-an/01-danh-muc-ao.md
+      - "H2. Dashboard": h-du-an/02-dashboard.md
+      - "H3. Backtest trung thực": h-du-an/03-backtest.md
+      - "H4. Chấm điểm tín dụng, trọn vẹn": h-du-an/04-tin-dung.md
+      - "H5. Hỏi đáp trên báo cáo": h-du-an/05-hoi-dap-bao-cao.md
+  - "Phụ lục":
+      - "P1. Công thức": phu-luc/01-cong-thuc.md
+      - "P2. Thuế, phí, hạn mức": phu-luc/02-thue-phi.md
+      - "P3. Sách, khóa học, dữ liệu": phu-luc/03-nguon-hoc.md
+  - Kênh nào hợp pháp ở Việt Nam: phap-ly.md
+  - Mục lục 61 bài: muc-luc.md
+  - Nguồn số liệu: nguon-so-lieu.md

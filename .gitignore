@@ -1,0 +1,10 @@
+.venv/
+site/
+.DS_Store
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+du-lieu/tai-ve/
+
+# trang do dự án H2 tạo ra
+du-an/ra/
